@@ -1,0 +1,5 @@
+i am typing this line from the git bash
+and i have used the vi command and then used to insert the etxt by pressing i
+hello there 
+i am ayush 
+i am using git for the first time 
